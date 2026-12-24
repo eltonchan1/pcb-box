@@ -662,13 +662,18 @@
       {
         "filename": "top.kicad_sch",
         "name": "top",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "5d3983b8-266c-4edb-9fb2-d595b37b3472"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR1-9,C1-2,D1-10,J1,R1-2,RV1,U1-2",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "5d3983b8-266c-4edb-9fb2-d595b37b3472",
+      "top"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
