@@ -1,8 +1,8 @@
 # pcb box
 
-![3d-render1](image(13).png)
-![3d-render2](image(14).png)
-![3d-render3](image(15).png)
+![3d-render1](images/image(13).png)
+![3d-render2](images/image(14).png)
+![3d-render3](images/image(15).png)
 
 nfc pcb (day 3) x pcb ornament (day 6) x gift boxes (day 9)
 <br>
@@ -15,32 +15,32 @@ an ornament; you can remove the lid and it turns into a led chaser ornament
 an nfc; the front panel has an nfc so you can remove the front panel (or keep it on) and write whatever you want on it
 <br>
 back panel:
-![backpanelpcb](image(5).png)
-![backpanel3d](backpanel.png)
+![backpanelpcb](images/image(5).png)
+![backpanel3d](images/backpanel.png)
 <br>
 base:
-![basepcb](image(6).png)
-![base3d1](base.png)
-![base3d2](base2.png)
+![basepcb](images/image(6).png)
+![base3d1](images/base.png)
+![base3d2](images/base2.png)
 <br>
 front panel:
-![frontpanelschematic](image(7).png)
-![frontpanelpcb](image(8).png)
-![frontpanel3d](frontpanel.png)
+![frontpanelschematic](images/image(7).png)
+![frontpanelpcb](images/image(8).png)
+![frontpanel3d](images/frontpanel.png)
 <br>
 left long side:
-![leftlongsidepcb](image(9).png)
-![leftlongside3d](leftlongside.png)
+![leftlongsidepcb](images/image(9).png)
+![leftlongside3d](images/leftlongside.png)
 <br>
 right long side:
-![rightlongsidepcb](image(10).png)
-![rightlongside3d](rightlongside.png)
+![rightlongsidepcb](images/image(10).png)
+![rightlongside3d](images/rightlongside.png)
 <br>
 top:
-![topschematic](image(11).png)
-![toppcb](image(12).png)
-![top3d1](top.png)
-![top3d2](top2.png)
+![topschematic](images/image(11).png)
+![toppcb](images/image(12).png)
+![top3d1](images/top.png)
+![top3d2](images/top2.png)
 
 # bom
 
