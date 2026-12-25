@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "top.kicad_pro",
+    "filename": "frontpanel.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -530,7 +530,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../step_construction/frontpanel.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -660,18 +660,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "top.kicad_sch",
-        "name": "top",
-        "uuid": "5d3983b8-266c-4edb-9fb2-d595b37b3472"
+        "filename": "frontpanel.kicad_sch",
+        "name": "frontpanel",
+        "uuid": "7de38934-176a-44c2-8ac9-0d948e83d5e9"
       }
     ],
-    "used_designators": "#PWR1-9,C1-2,D1-10,J1,R1-2,RV1,U1-2",
+    "used_designators": "AE1,C1,D1,R1,U1",
     "variants": []
   },
   "sheets": [
     [
-      "5d3983b8-266c-4edb-9fb2-d595b37b3472",
-      "top"
+      "7de38934-176a-44c2-8ac9-0d948e83d5e9",
+      "frontpanel"
     ]
   ],
   "text_variables": {},

@@ -267,7 +267,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "leftlongside.kicad_pro",
+    "filename": "base.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -305,7 +305,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../step_construction/base.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -316,8 +316,8 @@
     "legacy_lib_list": [],
     "top_level_sheets": [
       {
-        "filename": "leftlongside.kicad_sch",
-        "name": "leftlongside",
+        "filename": "base.kicad_sch",
+        "name": "base",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ]

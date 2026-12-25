@@ -267,7 +267,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "rightlongside.kicad_pro",
+    "filename": "backpanel.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -305,7 +305,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../step_construction/backpanel.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -316,8 +316,8 @@
     "legacy_lib_list": [],
     "top_level_sheets": [
       {
-        "filename": "rightlongside.kicad_sch",
-        "name": "rightlongside",
+        "filename": "backpanel.kicad_sch",
+        "name": "backpanel",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ]
